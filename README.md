@@ -2,6 +2,11 @@
 
 A small PHP login and registration system. It uses OOP, PDO, and SQLite.
 
+## Links
+
+- Figma design: https://www.figma.com/design/1yJ5nQsp6Xx4AlKUgoEc4t/Auth-Page-Design?node-id=0-1&t=MlaIy81duGXlRRaN-1
+- Screen recording: [docs/screen-recording.mp4](docs/screen-recording.mp4)
+
 ## Requirements
 
 - PHP 8.1 or newer
